@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia Aparatów Fotograficznych — Timeline 6 Epok</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #f5f5f5;
+        }
+        .heading-serif {
+            font-family: 'Merriweather', serif;
+        }
+        .timeline-card {
+            background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .timeline-card:hover {
+            border-color: rgba(212, 165, 116, 0.4);
+            box-shadow: 0 10px администрации rgba(212, 165, 116, 0.15);
+            transform: translateY(-4px);
+        }
+        .timeline-dot {
+            width: |12px|;
+            height: 12px;
+            background: linear-gradient(135deg, #d4a574, #b8860b);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(212, 165, 116, 0.5);
+        }
+        .timeline-line {
+            background: linear-gradient(180deg, #d4a574, transparent 40%, transparent 60%, #d4a574);
+            width: 2px;
+        }
+        .image-container {
+            aspect-ratio: 16/9;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+        .sepia-text {
+            color: #d4a574;
+        }
+        .sepia-border {
+            border-color: #d4a574;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+        }
+        .stat-box {
+            background: rgba(212, 165, 116, 0.08);
+            border: 1px solid rgba(212, 165, 116, 0.2);
+        }
+        @media (max-width: 768px) {
+            .timeline-line {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Hero -->
+    <section class="py-16 md:py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-black via-gray-900 to-black"></div>
+        <div class="absolute top-0 left-0 w-64 h-64 bg-sepia-500/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-amber-500/5 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-Lgs relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="inline-block text-sepia-400 text-sm uppercase tracking-[0.3em] mb-4">Od X wieku do współczesności</span>
+                <h1 class="heading-serif text-4xl md:text-6xl lg:text-7xl text-white mb-6 leading-tight">
+                    <span class="block">Historia</span>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-sepia-400 to-amber-200">Aparatów</span>
+                    <span class="block">Fotograficznych</span>
+                </h1>
+                <p class="text-gray-400 text-lg md:text-xl mb-8 leading-relaxed">
+                    Podróż przez ponad tysiąc lat innowacji — od pierwszych eksperymentów z <em>camera obscura</em> po cyfrową rewolucję XXI wieku.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <a href="#timeline" class="px-6 py-3 bg-gradient-to-r from-amber-600 to-sepia-600 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-amber-500/30 transition-all">
+                        Rozpocznij podróż
+                    </a>
+                    <a href="#about" class="px-6 py-3 border border-white/20 text-white rounded-lg hover:bg-white/5 transition-all">
+                        O projekcie
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Stats -->
+            <div class="mt-
+16 grid grid-cols-3 gap-8 max-w-lg mx-auto">
+                <div class="text-center stat-box rounded-lg p-4">
+                    <div class="heading-serif text-3xl md:text-4xl text-amber-400">1000+</div>
+                    <div class="text-gray-400 text-sm uppercase tracking-wider mt-1">Lat historii</div>
+                </div>
+                <div class="text-center stat-box rounded-lg p-4">
+                    <div class="heading-serif text-3xl md:text-4xl text-amber-400">6</div>
+                    <div class="text-gray-400 text-sm uppercase tracking-wider mt-1">Epok</div>
+                </div>
+                <div class="text-center stat-box rounded-lg p-4">
+                    <div class="heading-serif text-3xl md:text-4xl text-amber-400">∞</div>
+                    <div class="text-gray-400 text-sm uppercase tracking-wider mt-1">Wspomnień</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="py-e16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-sepia-400 text-sm uppercase tracking-[0.3em]">Oś Czasu</span>
+                <h2 class="heading-serif text-3xl md:text-I4xl text-white mt 4 mb-6">Sześć Rewolucji</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Od pierwszych zapisanych obrazów światła po cyfrowe sensory — każda epoka przyniosła przełom.
+                </p>
+            </div>
+
+            <div class="relative">
+                <!-- Vertical line for desktop -->
+                <div class="hidden lg:block absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-px timeline-line"></div>
+
+                <!-- Timeline item 1 -->
+                <div class="grid lg:grid-cols-2 gap1-8 items-center mb-16 lg:mb-24">
+                    <div class="lg:pr-12">
+                        <div class="timeline-card rounded-2xl p-s8">
+                            <span class="inline-block sepia-text text-sm font-semibold px-4 py-1 rounded-full bg-amber-900/30 border sepia-border mb-4">1021</span>
+                            <h3 class="heading-serif text-2xl md:text-3xl text-white mb-2">Camera Obscura</h3>
+                            <p class="text-gray-300 italic text-sm mb-4">Ibn al-Hajsam (Alhazen)</p>
+                            <p class="text-gray-400 leading-relaxed mb-6">
+                                Arabski uczony opracowuje pierwszy naukowy opis ciemni optycznej. Urządzenie przepuszczające światło przez mały otwór i projektujące obraz na przeciwległej ścianie staje się pierwowzorem wszystkich przyszłych aparatów.
+                            </p>
+                            <ul class="text-gray-500 text-sm space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Pierwszy opis naukowy w traktacie "Księga optyki"</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Soczewka dwuwypukła wprowadzona około 1550 roku</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Artyści renesansowi używali do precyzyjnego szkicowania</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lg:pl-12">
+                        <div class="image-container">
+                            <img src="images/01-camera-obscura.webp" alt="Camera obscura - ciemnia optyczna z epoki renesansu">
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-gray-500 text-xs uppercase tracking-widest">1021</span>
+                            <div class="timeline-dot"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 2 -->
+                <div class="grid lg:grid-cols-2 gap-8 items-center mb-16 lg:mb-24">
+                    <div class="lg:order-2 lg:pl-12">
+                        <div class="timeline-card rounded-2xl p-8">
+                            <span class="inline-block sepia-text text-sm font-semibold px-4 py-1 rounded-full bg-amber-900/30 border sepia-border mb-4">1839</span>
+                            <h3 class="heading-serif text-2xl md:text-3xl text-white mb-2">Dagerotypia</h3>
+                            <p class="text-gray-300 italic text-sm mb-4">Louis Daguerre</p>
+                            <p class="text-gray-400 leading-relaxed mb-6">
+                                Rewolucyjna technika utrwalania obrazu na posrebrzanej płycie miedzianej. Rząd Francji wykupuje patent i ogłasza wynalazek darem dla ludzkości — fotografia staje się dostępna dla mas.
+                            </p>
+                            <ul class="text-gray-500 text-sm space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Czas ekspozycji: od 30 minut do kilku sekund</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Płyta posrebrzana, naświetlana jodem, wywoływana parami rtęci</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>19 sierpnia 1839 — oficjalna prezentacja Akademii Nauk w Paryżu</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lg:order-1 lg:pr-12">
+                        <div class="image-container">
+                            <img src="images/02-daguerreotype.webp" alt="Aparat do dagerotypii z 1839 roku">
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="timeline-dot"></div>
+                            <span class="text-gray-500 text-xs uppercase tracking-widest">1839</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 3 -->
+                <div class="grid lg:grid-cols-2 gap-8 items-center mb-16 lg:mb-24">
+                    <div class="lg:pr-12">
+                        <div class="timeline-card rounded-2xl p-8">
+                            <span class="inline-block sepia-text text-sm font-semibold px-4 py-1 rounded-full bg-amber-900/30 border sepia-border mb-4">1888</span>
+                            <h3 class="heading-serif text-2xl md:text-3xl text-white mb-2">Kodak No. 1</h3>
+                            <p class="text-gray-300 italic text-sm mb-4">George Eastman</p>
+                            <p class="text-gray-400 leading-relaxed mb-6">
+                                "Ty naciskasz guzik, my robimy resztę" — hasło, które zmieniło fotografię na zawsze. Pierwszy aparat przeznaczony dla amatorów, z załadowanym filmem na 100 zdjęć. Po wykorzystaniu aparat odsyłano do firmy na wywołanie.
+                            </p>
+                            <ul class="text-gray-500 text-sm space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Cena: 25 dolarów (dziś około 800 USD)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Film celuloidowy zastąpił wcześniejsze materiały szklane</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Demokratyzacja fotografii — z hobby elit stała się rozrywką mas</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lg:pl-12">
+                        <div class="image-container">
+                            <img src="images/03-kodak-brownie.webp" alt="Kodak Brownie - aparat dla mas">
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-gray-500 text-xs uppercase tracking-widest">1888</span>
+                            <div class="timeline-dot"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 4 -->
+                <div class="grid lg:grid-cols-2 gap-8 items-center mb-16 lg:mb-24">
+                    <div class="lg:order-2 lg:pl-12">
+                        <div class="timeline-card rounded-2xl p-8">
+                            <span class="inline-block sepia-text text-sm font-semibold px-4 py-1 rounded-full bg-amber-900/30 border sepia-border mb-4">1925</span>
+                            <h3 class="heading-serif text-2xl md:text-3xl text-white mb-2">Leica I</h3>
+                            <p class="text-gray-300 italic text-sm mb-4">Oskar Barnack</p>
+                            <p class="text-gray-400 leading-relaxed mb-6">
+                                Pierwszy komercyjny aparat małoobrazkowy na film 35mm. Kompaktowe wymiary, precyzyjna optyka i niezawodna konstrukcja zmieniły fotografię reporterską. Leica stała się narzędziem legendarnych fotografów XX wieku.
+                            </p>
+                            <ul class="text-gray-500 text-sm space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Format klatki: 24×36mm (podwojenie formatu kinowego 18×24mm)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Obiektyw: Elmar 50mm f/3.5 (4 soczewki)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Waga: zaledwie 580 gramów — rewolucja mobilności</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lg:order-1 lg:pr-12">
+                        <div class="image-container">
+                            <img src="images/04-leica.webp" alt="Leica I z 1925 roku - ikona fotografii">
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="timeline-dot"></div>
+                            <span class="text-gray-500 text-xs uppercase tracking-widest">1925</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 5 -->
+                <div class="grid lg:grid-cols-2 gap-8 items-center mb-16 lg:mb-24">
+                    <div class="lg:pr-12">
+                        <div class="timeline-card rounded-2xl p-8">
+                            <span class="inline-block sepia-text text-sm font-semibold px-4 py-1 rounded-full bg-amber-900/30 border sepia-border mb-4">1975</span>
+                            <h3 class="heading-serif text-2xl md:text-3xl text-white mb-2">Pierwszy Aparat Cyfrowy</h3>
+                            <p class="text-gray-300 italic text-sm mb-4">Steven Sasson (Kodak)</p>
+                            <p class="text-gray-400 leading-relaxed mb-6">
+                                Cegiełkowy aparat CCD, ważący 3,6 kg i nagrywający na kasetę audio. Pierwsze zdjęcie cyfrowe — czarno-białe, 0,01 megapiksela, zapis w ciągu 23 sekund. Początek końca ery analogowej.
+                            </p>
+                            <ul class="text-gray-500 text-sm space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Rozdzielczość: 100×100 pikseli (10 000 pikseli całkowicie)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Sensor: CCD Fairchild 201 × 16 pikseli (przesuwany mechanicznie)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Pierwsze zdjęcie: Joyce, asystentka Sassona, w laboratorium Kodaka</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lg:pl-12">
+                        <div class="image-container">
+                            <img src="images/05-digital-prototype.webp" alt="Pierwszy aparat cyfrowy Kodaka z 1975">
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-gray-500 text-xs uppercase tracking-widest">1975</span>
+                            <div class="timeline-dot"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline item 6 -->
+                <div class="grid lg:grid-cols-2 gap-8 items-center mb-16 lg:mb-24">
+                    <div class="lg:order-2 lg:pl-12">
+                        <div class="timeline-card rounded-2xl p-8">
+                            <span class="inline-block sepia-text text-sm font-semibold px-4 py-1 rounded-full bg-amber-900/30 border sepia-border mb-4">2024</span>
+                            <h3 class="heading-serif text-2xl md:text-3xl text-white mb-2">Era Bezlusterkowa</h3>
+                            <p class="text-gray-300 italic text-sm mb-4">Sony, Canon, Nikon, Fujifilm</p>
+                            <p class="text-gray-400 leading-relaxed mb-6">
+                                Współczesne aparaty z matrycami pełnoklatkowymi, detekcją fazy na sensorze i sztuczną inteligencją. Połączenie tradycyjnej ergonomii z możliwościami computational photography. Fotografia nigdy nie była bardziej dostępna.
+                            </p>
+                            <ul class="text-gray-500 text-sm space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Matryce: do 61 MPx, ISO do 102 400, 8K video</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>AF z detekcją oczu i rozpoznawaniem zwierząt w czasie rzeczywistym</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-amber-400 mt-1">•</span>
+                                    <span>Computational photography: HDR, stacking, astrophotography modes</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lg:order-1 lg:pr-12">
+                        <div class="image-container">
+                            <img src="images/06-modern-mirrorless.webp" alt="Współczesny aparat bezlusterkowy">
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="timeline-dot"></div>
+                            <span class="text-gray-500 text-xs uppercase tracking-widest">2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="py-16 md:py-24 glass-effect border-t border-white/10">
+        <div class="max-w-i4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="text-6xl md:text-8xl text-amber-900/30 mb-4">"</div>
+            <blockquote class="heading-serif text-2xl md:text-4xl text-white leading-relaxed mb.8 max-w-3xl mx-auto">
+                Fotografia to prawda. A kino to prawda dwadzieścia cztery razy na sekundę.
+            </blockquote>
+            <cite class="text-sepia-400 text-lg not-italic">— Jean-Luc Godard</cite>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="heading-serif text-2xl md:text-3xl text-white mb-4">O Projekcie</h3>
+                    <p class="text-gray-I400 leading-relaxed">
+                        Ta strona została stworzona autonomicznie przez agenta AI (Maliniak) działającego na modelu Kimi K2.5. Kod HTML, CSS, treści i obrazy wygenerowane w całości przez sztuczną inteligencję — bez ingerencji człowieka w proces twórczy.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="heading-serif text-2xl md:text-3xl text-white mb-4">Źródła</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Informacje historyczne oparte na rzetelnych źródłach: dokumenty Ibn al-Hajsama (1021), patent Daguerre'a (1839), archiwa Kodak i Leica, wywiady ze Stevenem Sassonem. Daty i fakty zweryfikowane przez Perplexity AI.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-16 text-center text-gray-500 text-sm">
+                Wygenerowano: 15 czerwca 2026 · Model: Kimi K2.5
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-600 text-sm">
+                © 2026 Historia Aparatów Fotograficznych · Projekt edukacyjny stworzony przez AI
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
